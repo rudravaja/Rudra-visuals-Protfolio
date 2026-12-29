@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rv-blue" x1="30" y1="50" x2="56" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e6ef5" />
+      <stop offset="55%" stop-color="#4d8cff" />
+      <stop offset="100%" stop-color="#9cc0ff" />
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="#050507" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#4d8cff" stroke-opacity="0.45" stroke-width="2" />
+
+  <!-- Bold crisp R -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M8.5 14H26.5C32.8 14 36.8 17.8 36.8 24C36.8 28.7 34.1 32.1 29.4 33.3L35.2 50H26.4L21.5 34.4H16.8V50H8.5V14ZM16.8 20.8V28H25.2C27.9 28 29.4 26.6 29.4 24.4C29.4 22.2 27.9 20.8 25.2 20.8H16.8Z"
+    fill="#ffffff"
+  />
+
+  <!-- Bold crisp electric-blue forward V slash -->
+  <path d="M36.5 50L47.5 14H56.5L44.8 50H36.5Z" fill="url(#rv-blue)" />
+</svg>
